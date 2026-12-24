@@ -1,0 +1,23 @@
+# Model checkpoints and weights
+/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# TensorBoard logs
+/logs/
+events.out.tfevents.*
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Local editor settings
+.vscode/
+.idea/
